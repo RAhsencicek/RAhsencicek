@@ -20,7 +20,7 @@
 ### 🚀 Recent Hunts (Featured Projects)
 <img src="https://media.tenor.com/PWl7LLlKWjoAAAAj/catrolling-cat.gif" width="130" align="right" alt="Cat Roll">
 
-- 🏭 Codlean MES AI Engine:** Architected a multi-layered AI engine for industrial monitoring. Implemented high-throughput **Kafka** streams and hybrid anomaly detection models to predict machinery failures and optimize uptime.
+- 🏭 **Codlean MES AI Engine & LLM:** Architected a multi-layered AI engine for industrial monitoring. Deployed **Llama 3.1** locally using Ollama to build a **RAG** architecture, acting as an AI assistant for factory data. Implemented high-throughput **Kafka** streams for anomaly detection.
 - 🐾 VisionVet-AI:** Lead engineer for a mobile AI diagnostic system. Developed **CNN-based** models (CoreML/ONNX) integrated with smartphone microscopy for early detection of parasitic diseases in livestock.
 - 📡 TEKNOFEST '25 Wireless Comms:** Developed a jammer-resilient BLE/LoRa communication pipeline. Built adaptive modulation modules in Python and implemented frequency-hopping strategies for secure signal processing.
 - 💊 Pharmora:** A sustainability-focused B2B platform designed to streamline drug exchange between pharmacies, reducing medical waste through a scalable **React/Node.js** and **Swift** ecosystem.
