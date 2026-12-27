@@ -21,7 +21,7 @@ My interests include practical AI automation, explainable machine learning, and 
 
 ---
 
-<h2>🚀 Recent Hunts (Featured Projects) <img src="https://media.tenor.com/PWl7LLlKWjoAAAAj/catrolling-cat.gif" width="85" alt="Cat Roll"></h2>
+<h2>🚀 Recent Hunts (Featured Projects)            <img src="https://media.tenor.com/PWl7LLlKWjoAAAAj/catrolling-cat.gif" width="85" alt="Cat Roll"></h2>
 
 | Project | What it demonstrates |
 | --- | --- |
